@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  class="is3d"
+  style="
+    --bg: rgb(15, 55, 43);
+    --ink: rgb(239, 231, 218);
+    --muted: rgb(204, 197, 183);
+    --hair: rgb(79, 105, 94);
+    --line: rgb(198, 47, 40);
+  "
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Subhu · Junior Frontend Developer</title>
+    <meta
+      name="description"
+      content="Junior frontend developer — React & TypeScript. Landing pages, React UI fixes and tests."
+    />
+    <meta property="og:site_name" content="Subhu" />
+    <meta property="og:title" content="Subhu · Junior Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Junior frontend developer — React & TypeScript. Landing pages, React UI fixes and tests."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://rony-890.github.io/portfolio/" />
+    <link
+      rel="preload"
+      as="image"
+      href="img/poses/pose-1.webp?v=3"
+      fetchpriority="high"
+    />
+    <meta
+      property="og:url"
+      content="https://rony-890.github.io/portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://rony-890.github.io/portfolio/img/og-cover.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Subhu, Junior Frontend Developer, portfolio cover"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://rony-890.github.io/portfolio/img/og-cover.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Subhu, Junior Frontend Developer, portfolio cover"
+    />
+    <script type="application/ld+json" id="ld-site">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Subhu",
+        "jobTitle": "Junior Frontend Developer",
+        "email": "mailto:sdas169797@gmail.com",
+        "sameAs": [
+          "https://github.com/rony-890",
+          "https://www.linkedin.com/in/subhu89000/"
+        ],
+        "knowsAbout": [
+          "React",
+          "TypeScript",
+          "Accessible interfaces",
+          "Landing pages",
+          "Frontend testing"
+        ]
+      }
+    </script>
+    <meta name="theme-color" content="#0F372B" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F372B'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' font-weight='700' fill='%23EFE7DA'%3ES%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="preconnect" href="https://res.cloudinary.com" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton:wght@400;700&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap"
+    />
+
+    <script src="js/projects.js?v=1"></script>
+    <script type="module" crossorigin="" src="js/main.js?v=31"></script>
+    <link rel="stylesheet" crossorigin="" href="css/main.css?v=45" />
+  </head>
+  <body>
+    <noscript>
+      <div class="seo-text">
+        <h2>About Subhu</h2>
+        <p>
+          Junior frontend developer focused on React, accessible interfaces,
+          landing pages, targeted testing, and frontend QA.
+        </p>
+        <h2>Selected work</h2>
+        <ul>
+          <li>
+            <a href="https://rony-890.github.io/react-accessible-search-demo/"
+              >Accessible Search</a
+            >: a React demo using local sample data.
+          </li>
+          <li>
+            <a href="https://github.com/rony-890/assist-ding/pull/2"
+              >Assist-Ding setup PR #2</a
+            >: an open React, Vite, TypeScript, and Tailwind setup with a
+            landing-page prototype.
+          </li>
+          <li>
+            <a href="https://github.com/Advance-Labs/aeo-toolkit/pull/70"
+              >AEO Toolkit PR #70</a
+            >: a merged component extraction and test.
+          </li>
+        </ul>
+        <h2>Contact</h2>
+        <p>
+          <a href="mailto:sdas169797@gmail.com">sdas169797@gmail.com</a>
+          ·
+          <a href="https://www.linkedin.com/in/subhu89000/">LinkedIn</a>
+        </p>
+      </div>
+    </noscript>
+    <header class="bar">
+      <button class="mark" data-go="hero" aria-label="Back to start">
+        Subhu
+      </button>
+      <button
+        class="burger"
+        id="burger"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="mono" style="color: inherit">Menu</span
+        ><i aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <nav id="menu" aria-label="Main">
+      <ol>
+        <li>
+          <a href="#about" data-go="about"
+            ><span class="mono">01</span><span class="d">About</span></a
+          >
+        </li>
+        <li>
+          <a href="#journey" data-go="journey"
+            ><span class="mono">02</span><span class="d">Journey</span></a
+          >
+        </li>
+        <li>
+          <a href="#services" data-go="services"
+            ><span class="mono">03</span><span class="d">What I do</span></a
+          >
+        </li>
+        <li>
+          <a href="#work" data-go="work"
+            ><span class="mono">04</span><span class="d">Work</span></a
+          >
+        </li>
+        <li>
+          <a href="#assist-ding" data-go="assist-ding"
+            ><span class="mono">05</span><span class="d">Assist-Ding</span></a
+          >
+        </li>
+        <li>
+          <a href="#contact" data-go="contact"
+            ><span class="mono">06</span><span class="d">Contact</span></a
+          >
+        </li>
+      </ol>
+    </nav>
+
+    <canvas id="cv" aria-hidden="true" width="150" height="1057"></canvas>
+
+    <main id="world">
+      <h1 class="sr-only">Subhu — junior frontend developer</h1>
+      <!-- Each .st is a stop on the line. data-gap: distance from the previous stop. data-hold: how long the camera rests.
+       Each .el: x,y = where it lands (fractions of the screen from centre), z = depth offset, f = where it flies in from. -->
+      <section
+        class="st"
+        id="hero"
+        data-label="Home"
+        data-gap="0"
+        data-hold=".45"
+        data-a="-0.5,0.0"
+        data-ma="-0.5,-0.04"
+      >
+        <div
+          class="el hero-scene"
+          data-p="0.02,-0.02"
+          data-mp="0,-0.06"
+          data-z="0"
+          data-f="0,0.05"
+        >
+          <p
+            class="d bb h-name intro split"
+            aria-hidden="true"
+          >
+            <span class="w"
+              ><span class="c" style="--i: 0">S</span
+              ><span class="c" style="--i: 1">U</span
+              ><span class="c" style="--i: 2">B</span
+              ><span class="c" style="--i: 3">H</span
+              ><span class="c" style="--i: 4">U</span></span
+            >
+          </p>
+          <div
+            class="garden-canvas-wrapper"
+            style="position: absolute; inset: 0; pointer-events: none"
+          >
+            <canvas
+              id="garden-canvas"
+              aria-hidden="true"
+              style="
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                display: block;
+              "
+            ></canvas>
+          </div>
+        </div>
+        <div
+          class="el hero-caption-scene"
+          data-p="-0.31,0.34"
+          data-mp="-0.02,0.24"
+          data-z="-.12"
+          data-f="-.1,.1"
+        >
+          <div class="h-cap">
+            <span class="mono">Developer · React & TypeScript</span>
+            <p class="lede">
+              Junior frontend developer. Landing pages, React UI fixes and
+              tests.
+            </p>
+          </div>
+        </div>
+        <div
+          class="el"
+          data-p="0.4,0.36"
+          data-mp="0.3,0.38"
+          data-z="-.2"
+          data-f="0,0"
+        >
+          <div class="h-cue"><i></i><span class="mono">Scroll</span></div>
+        </div>
+      </section>
+
+      <section
+        class="st"
+        id="about"
+        data-label="About"
+        data-gap="2.5"
+        data-hold=".85"
+        data-a="-0.06,-0.36"
+        data-ma="0.38,-0.36"
+      >
+        <div
+          class="el far"
+          data-p="-0.18,0.075"
+          data-mp="0,-0.22"
+          data-z=".35"
+          data-f="-.35,.05"
+          data-r="28"
+          style="visibility: hidden"
+        >
+          <figure class="ab-fig pose" style="margin: 0">
+            <img
+              src="img/poses/pose-1.webp?v=3"
+              alt="Subhu"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+              class="on"
+            /><img
+              alt=""
+              data-defer-src="img/poses/pose-2.webp?v=3"
+            /><img alt="" data-defer-src="img/poses/pose-3.webp?v=3" /><img
+              alt=""
+              data-defer-src="img/poses/pose-4.webp?v=3"
+            /><img alt="" data-defer-src="img/poses/pose-5.webp?v=3" /><img
+              alt=""
+              data-defer-src="img/poses/pose-6.webp?v=3"
+            /><img alt="" data-defer-src="img/poses/pose-7.webp?v=3" /><img
+              alt=""
+              data-defer-src="img/poses/pose-8.webp?v=3"
+            />
+          </figure>
+        </div>
+        <div
+          class="el"
+          data-p="0.18,0.12"
+          data-mp="0,0.26"
+          data-z="-.08"
+          data-f=".3,0"
+          data-r="-22"
+          style="visibility: hidden"
+        >
+          <div class="ab-txt">
+            <span class="mono">About</span>
+            <p
+              class="d bb ab-big split"
+              aria-label="Independent Front-End Developer"
+            >
+              <span class="w"
+                ><span class="c" style="--i: 0">I</span
+                ><span class="c" style="--i: 1">n</span
+                ><span class="c" style="--i: 2">d</span
+                ><span class="c" style="--i: 3">e</span
+                ><span class="c" style="--i: 4">p</span
+                ><span class="c" style="--i: 5">e</span
+                ><span class="c" style="--i: 6">n</span
+                ><span class="c" style="--i: 7">d</span
+                ><span class="c" style="--i: 8">e</span
+                ><span class="c" style="--i: 9">n</span
+                ><span class="c" style="--i: 10">t</span></span
+              >
+              <span class="w"
+                ><span class="c" style="--i: 11">F</span
+                ><span class="c" style="--i: 12">r</span
+                ><span class="c" style="--i: 13">o</span
+                ><span class="c" style="--i: 14">n</span
+                ><span class="c" style="--i: 15">t</span
+                ><span class="c" style="--i: 16">-</span
+                ><span class="c" style="--i: 17">E</span
+                ><span class="c" style="--i: 18">n</span
+                ><span class="c" style="--i: 19">d</span></span
+              >
+              <span class="w"
+                ><span class="c" style="--i: 20">D</span
+                ><span class="c" style="--i: 21">e</span
+                ><span class="c" style="--i: 22">v</span
+                ><span class="c" style="--i: 23">e</span
+                ><span class="c" style="--i: 24">l</span
+                ><span class="c" style="--i: 25">o</span
+                ><span class="c" style="--i: 26">p</span
+                ><span class="c" style="--i: 27">e</span
+                ><span class="c" style="--i: 28">r</span></span
+              >
+            </p>
+            <p class="lede">
+              I'm Subhu, a junior front-end developer and student based in
+              India. I design and build websites, shaping ideas into clear,
+              thoughtful experiences on the web. I'm drawn to purposeful
+              layouts, considered details, and interfaces that feel easy to use.
+              I approach each project with curiosity, care, and a steady desire
+              to improve my craft. I value clear, accessible interfaces and the
+              small details that make a website feel considered. I'm always
+              learning and refining how I bring ideas to life on the web.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="st"
+        id="numbers"
+        data-dark="1"
+        data-label="By the numbers"
+        data-gap="3"
+        data-hold=".7"
+        data-a="0,0.36"
+        data-ma="-0.4,0.42"
+      >
+        <div
+          class="el far"
+          data-p="-0.3,-0.04"
+          data-mp="-0.12,-0.27"
+          data-z=".55"
+          data-f="-.2,-.1"
+          style="visibility: hidden"
+        >
+          <div class="num">
+            <span class="mono">Creating since</span>
+            <p class="d t1" style="font-size: 77.1px">2026</p>
+          </div>
+        </div>
+        <div
+          class="el"
+          data-p="0.04,0.12"
+          data-mp="0.08,0.0"
+          data-z="0"
+          data-f="0,.15"
+          style="visibility: hidden"
+        >
+          <div class="num">
+            <span class="mono">Projects</span>
+            <p class="d b7" aria-label="10+ projects">
+              <span id="count">0</span>+
+            </p>
+          </div>
+        </div>
+        <div
+          class="el"
+          data-p="0.33,-0.14"
+          data-mp="-0.12,0.27"
+          data-z="-.22"
+          data-f=".25,-.1"
+          style="visibility: hidden"
+        >
+          <div class="num num-worked">
+            <span class="mono num-worked-label"
+              ><span>Worked</span><span class="num-with">with</span></span
+            >
+            <p class="d t1">2</p>
+            <span class="mono num-company">company</span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="st"
+        id="journey"
+        data-label="Journey"
+        data-gap="3"
+        data-hold=".5"
+        data-a="0,0.3"
+        data-ma="-0.38,0.3"
+      >
+        <div
+          class="el"
+          data-p="0,-0.06"
+          data-mp="0,-0.08"
+          data-z="0"
+          data-f="0,.1"
+          style="visibility: hidden"
+        >
+          <p
+            class="d bb jr-h split"
+            style="position: relative; font-size: 34.2px"
+            aria-label="The journey"
+          >
+            <span class="runner run" aria-hidden="true"
+              ><svg viewBox="0 0 36 44">
+                <g class="rr">
+                  <path
+                    class="far"
+                    data-k="lb"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                    d="M17 25.5l0.00 8.60l-1.83 8.61"
+                  ></path>
+                  <path
+                    class="far"
+                    data-k="ab"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                    d="M19.6 14.2l0.45 6.38l5.55 0.78"
+                  ></path>
+                  <path
+                    data-k="tor"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                    d="M17 25.5L20 13"
+                  ></path>
+                  <circle
+                    data-k="hd"
+                    r="4.6"
+                    fill="currentColor"
+                    cx="21.4"
+                    cy="6.40"
+                  ></circle>
+                  <path
+                    data-k="lf"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                    d="M17 25.5l0.00 8.60l-8.72 -1.19"
+                  ></path>
+                  <path
+                    data-k="af"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                    d="M19.6 14.2l0.45 6.38l5.55 0.78"
+                  ></path>
+                </g>
+                <g class="rj">
+                  <circle cx="20" cy="5.6" r="4.6" fill="currentColor"></circle>
+                  <path
+                    d="M19.2 11.6 17.6 24.4M18.8 14.6l6.4-3.4 2-6.2M18.8 14.6l-6.4-3 -1.6-6.4M17.6 24.4l7 2.4 1.6 7.6M17.6 24.4l-6.6 3.8 2.2 7.2"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  ></path>
+                </g></svg></span
+            ><span class="w"
+              ><span class="c" style="--i: 0">T</span
+              ><span class="c" style="--i: 1">h</span
+              ><span class="c" style="--i: 2">e</span></span
+            >
+            <span class="w"
+              ><span class="c" style="--i: 3">j</span
+              ><span class="c" style="--i: 4">o</span
+              ><span class="c" style="--i: 5">u</span
+              ><span class="c" style="--i: 6">r</span
+              ><span class="c" style="--i: 7">n</span
+              ><span class="c" style="--i: 8">e</span
+              ><span class="c" style="--i: 9">y</span></span
+            >
+          </p>
+        </div>
+        <div
+          class="el"
+          data-p="0.12,0.15"
+          data-mp="0.05,0.12"
+          data-z="-.15"
+          data-f=".1,0"
+          style="visibility: hidden"
+        >
+          <p class="d bb jr-sub">so far</p>
+        </div>
+      </section>
+
+      <section
+        class="st ms-st"
+        data-label="Journey"
+        data-gap="1.35"
+        data-hold=".32"
+        data-ease=".55"
+        data-a="0,0.3"
+        data-ma="-0.38,-0.03"
+      >
+        <div
+          class="el"
+          data-p="0,0.3"
+          data-mp="-0.38,-0.03"
+          data-z="0"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <i class="node" aria-hidden="true"></i>
+        </div>
+        <div
+          class="el far"
+          data-p="-0.2,-0.05"
+          data-mp="0.08,-0.12"
+          data-z=".25"
+          data-f="-0.25,0"
+          style="visibility: hidden"
+        >
+          <p class="d yr yr-range" aria-label="March to August 2026">MAR–AUG</p>
+        </div>
+        <div
+          class="el"
+          data-p="0.2,0.04"
+          data-mp="0.08,0.165"
+          data-z="-.1"
+          data-f="0.2,0"
+          style="visibility: hidden"
+        >
+          <div class="ms">
+            <span class="mono">Frontend foundations</span>
+            <div class="ms-row">
+              <svg
+                class="tools"
+                viewBox="0 0 214 108"
+                role="img"
+                aria-label="A fan of color swatches, a disk and a hobby knife"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <g class="sw" transform="translate(66 96)">
+                  <g class="sw-c" style="--a: -72deg">
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="62"
+                      rx="1.5"
+                      fill="var(--bg)"
+                    ></rect>
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="22"
+                      rx="1.5"
+                      fill="#C62F28"
+                      stroke="none"
+                    ></rect>
+                    <path d="M-8 -40h16M-5 -33h10M-5 -28h7"></path>
+                  </g>
+                  <g class="sw-c" style="--a: -54deg">
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="62"
+                      rx="1.5"
+                      fill="var(--bg)"
+                    ></rect>
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="22"
+                      rx="1.5"
+                      fill="#F47920"
+                      stroke="none"
+                    ></rect>
+                    <path d="M-8 -40h16M-5 -33h10M-5 -28h7"></path>
+                  </g>
+                  <g class="sw-c" style="--a: -36deg">
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="62"
+                      rx="1.5"
+                      fill="var(--bg)"
+                    ></rect>
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="22"
+                      rx="1.5"
+                      fill="#F2C230"
+                      stroke="none"
+                    ></rect>
+                    <path d="M-8 -40h16M-5 -33h10M-5 -28h7"></path>
+                  </g>
+                  <g class="sw-c" style="--a: -18deg">
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="62"
+                      rx="1.5"
+                      fill="var(--bg)"
+                    ></rect>
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="22"
+                      rx="1.5"
+                      fill="#121413"
+                      stroke="none"
+                    ></rect>
+                    <path d="M-8 -40h16M-5 -33h10M-5 -28h7"></path>
+                  </g>
+                  <g class="sw-c" style="--a: 0deg">
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="62"
+                      rx="1.5"
+                      fill="var(--bg)"
+                    ></rect>
+                    <rect
+                      x="-8"
+                      y="-62"
+                      width="16"
+                      height="22"
+                      rx="1.5"
+                      fill="#E5484D"
+                      stroke="none"
+                    ></rect>
+                    <path d="M-8 -40h16M-5 -33h10M-5 -28h7"></path>
+                  </g>
+                  <circle r="3" fill="var(--bg)"></circle>
+                  <circle r=".9" fill="currentColor"></circle>
+                </g>
+                <g class="zip" transform="translate(104 18)">
+                  <path
+                    d="M4 0h46l6 6v50a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z"
+                    fill="var(--bg)"
+                  ></path>
+                  <rect x="15" y="0" width="22" height="17" rx="1"></rect>
+                  <path d="M20 4v9"></path>
+                  <rect x="8" y="30" width="40" height="22" rx="2"></rect>
+                  <text
+                    x="28"
+                    y="44"
+                    fill="currentColor"
+                    stroke="none"
+                    font-family="Geist Mono, ui-monospace, monospace"
+                    font-size="7"
+                    letter-spacing=".6"
+                    text-anchor="middle"
+                  >
+                    100MB
+                  </text>
+                  <path d="M5 26h4M47 26h4"></path>
+                </g>
+                <g class="knife" transform="translate(120 100) rotate(-22)">
+                  <rect
+                    x="0"
+                    y="-4.5"
+                    width="62"
+                    height="9"
+                    rx="4.5"
+                    fill="var(--bg)"
+                  ></rect>
+                  <path
+                    d="M10 -4.5v9M14 -4.5v9M18 -4.5v9M22 -4.5v9M26 -4.5v9"
+                  ></path>
+                  <path d="M62 -5.5h9l2 2v7l-2 2h-9Z" fill="var(--bg)"></path>
+                  <path d="M73 -3 96 0 73 3.5Z" fill="var(--bg)"></path>
+                </g>
+              </svg>
+            </div>
+            <p>
+              Started learning frontend development and building my
+              fundamentals.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="st ms-st"
+        data-label="Journey"
+        data-gap="1.35"
+        data-hold=".32"
+        data-ease=".55"
+        data-a="0,0.3"
+        data-ma="-0.38,-0.03"
+      >
+        <div
+          class="el"
+          data-p="0,0.3"
+          data-mp="-0.38,-0.03"
+          data-z="0"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <i class="node" aria-hidden="true"></i>
+        </div>
+        <div
+          class="el far"
+          data-p="0.2,-0.05"
+          data-mp="0.08,-0.12"
+          data-z=".25"
+          data-f="0.25,0"
+          style="visibility: hidden"
+        >
+          <p class="d yr yr-range" aria-label="September 2026 to present">
+            SEP–PRESENT
+          </p>
+        </div>
+        <div
+          class="el"
+          data-p="-0.2,0.04"
+          data-mp="0.08,0.165"
+          data-z="-.1"
+          data-f="-0.2,0"
+          style="visibility: hidden"
+        >
+          <div class="ms">
+            <span class="mono">Building & contributing</span>
+            <div class="ms-row">
+              <svg
+                class="crt"
+                viewBox="0 0 96 86"
+                role="img"
+                aria-label="Desktop computer with a loading bar"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="14" y="3" width="68" height="54" rx="3"></rect>
+                <rect x="21" y="9" width="54" height="40" rx="1.5"></rect>
+                <rect x="24.5" y="12.5" width="47" height="33" rx="4"></rect>
+                <circle cx="19.5" cy="53" r=".9" fill="currentColor"></circle>
+                <path d="M26 57v3.5h44V57"></path>
+                <rect x="5" y="60.5" width="86" height="17" rx="2.5"></rect>
+                <path d="M5.5 65h85"></path>
+                <path d="M60 71.5h23"></path>
+                <circle cx="13" cy="71.5" r="1.4"></circle>
+                <path d="M5 72.5c-3 .5-4 3-3.5 6.5"></path>
+                <text
+                  x="48"
+                  y="27"
+                  fill="currentColor"
+                  stroke="none"
+                  font-family="Geist Mono, ui-monospace, monospace"
+                  font-size="5.6"
+                  letter-spacing=".7"
+                  text-anchor="middle"
+                >
+                  LOADING
+                  <tspan class="crt-dots">...</tspan>
+                </text>
+                <rect x="30" y="31.5" width="36" height="6" rx="3"></rect>
+                <rect
+                  class="crt-fill"
+                  x="32"
+                  y="33.25"
+                  width="32"
+                  height="2.5"
+                  rx="1.25"
+                  fill="var(--line)"
+                  stroke="none"
+                ></rect>
+              </svg>
+              <p>
+                Developing Assist-Ding and contributing to Advance Labs’ AEO
+                Toolkit.
+              </p>
+            </div>
+            <div class="ms-links">
+              <a
+                href="https://github.com/rony-890/assist-ding/pull/2"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Assist-Ding setup PR</a
+              >
+              <a
+                href="https://github.com/Advance-Labs/aeo-toolkit/pull/70"
+                target="_blank"
+                rel="noopener noreferrer"
+                >AEO Toolkit contribution</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="st svc-st"
+        id="services"
+        data-dark="1"
+        data-label="What I do"
+        data-gap="2.2"
+        data-hold="1.1"
+        data-a="0.46,-0.21"
+        data-ma="0.46,-0.25"
+      >
+        <div
+          class="el far"
+          data-p="0,-0.33"
+          data-mp="0,-0.37"
+          data-z=".35"
+          data-f="0,-.1"
+          style="visibility: hidden"
+        >
+          <p
+            class="d bb svc-h split"
+            aria-label="What I do"
+            style="font-size: 44.1px"
+          >
+            <span class="w"
+              ><span class="c" style="--i: 0">W</span
+              ><span class="c" style="--i: 1">h</span
+              ><span class="c" style="--i: 2">a</span
+              ><span class="c" style="--i: 3">t</span></span
+            >
+            <span class="w"><span class="c" style="--i: 4">I</span></span>
+            <span class="w"
+              ><span class="c" style="--i: 5">d</span
+              ><span class="c" style="--i: 6">o</span></span
+            >
+          </p>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.28,-0.2"
+          data-mp="-0.15,-0.34"
+          data-z="0.1"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <p class="d svc-nm">Accessible UI</p>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.28,-0.14"
+          data-mp="0.15,-0.16"
+          data-z="0.1"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <p class="d svc-nm">Landing Pages</p>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.24,0.12"
+          data-mp="0,0.02"
+          data-z="0.1"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <p class="d svc-nm">Targeted Testing</p>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.24,0.28"
+          data-mp="-0.15,0.2"
+          data-z="0.1"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <p class="d svc-nm">React UI Refinements</p>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0,0"
+          data-mp="0.12,0.38"
+          data-z="0.1"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <p class="d svc-nm">Interface QA</p>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.650,0.442"
+          data-mp="-0.520,0.442"
+          data-z="0.25"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.298,0.034"
+          data-mp="0.239,0.034"
+          data-z="0.33"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.332,0.045"
+          data-mp="0.265,0.045"
+          data-z="1.00"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.412,-0.271"
+          data-mp="0.329,-0.271"
+          data-z="0.41"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.257,-0.468"
+          data-mp="0.206,-0.468"
+          data-z="1.00"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.549,0.323"
+          data-mp="0.439,0.323"
+          data-z="-0.07"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.550,0.198"
+          data-mp="0.440,0.198"
+          data-z="0.92"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.536,0.429"
+          data-mp="0.428,0.429"
+          data-z="0.41"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.438,-0.176"
+          data-mp="0.351,-0.176"
+          data-z="-0.01"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.093,-0.215"
+          data-mp="-0.074,-0.215"
+          data-z="1.48"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.298,0.397"
+          data-mp="0.238,0.397"
+          data-z="-0.19"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.079,0.009"
+          data-mp="0.063,0.009"
+          data-z="0.50"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.532,-0.467"
+          data-mp="0.425,-0.467"
+          data-z="0.39"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.214,0.446"
+          data-mp="0.171,0.446"
+          data-z="0.68"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.123,-0.227"
+          data-mp="-0.098,-0.227"
+          data-z="0.39"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.218,0.033"
+          data-mp="-0.174,0.033"
+          data-z="0.87"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.528,-0.044"
+          data-mp="0.423,-0.044"
+          data-z="1.34"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.175,0.017"
+          data-mp="0.140,0.017"
+          data-z="0.66"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.571,-0.108"
+          data-mp="0.457,-0.108"
+          data-z="1.05"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.113,-0.157"
+          data-mp="0.090,-0.157"
+          data-z="0.33"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.383,0.396"
+          data-mp="0.307,0.396"
+          data-z="-0.09"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="-0.549,-0.098"
+          data-mp="-0.439,-0.098"
+          data-z="-0.01"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 3px; height: 3px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.645,-0.294"
+          data-mp="0.516,-0.294"
+          data-z="0.90"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="-0.056,0.098"
+          data-mp="-0.045,0.098"
+          data-z="-0.04"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 7px; height: 7px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.500,0.410"
+          data-mp="0.400,0.410"
+          data-z="1.38"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 7px; height: 7px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.339,-0.236"
+          data-mp="0.272,-0.236"
+          data-z="-0.28"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.551,-0.523"
+          data-mp="-0.441,-0.523"
+          data-z="0.87"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.313,-0.011"
+          data-mp="0.251,-0.011"
+          data-z="1.01"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 4px; height: 4px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="0.497,-0.278"
+          data-mp="0.397,-0.278"
+          data-z="0.41"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 7px; height: 7px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="-0.496,-0.011"
+          data-mp="-0.397,-0.011"
+          data-z="-0.29"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 7px; height: 7px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="0.178,0.443"
+          data-mp="0.142,0.443"
+          data-z="-0.26"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 7px; height: 7px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.405,0.492"
+          data-mp="-0.324,0.492"
+          data-z="0.77"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+        <div
+          class="el"
+          data-abs="1"
+          data-p="-0.304,-0.291"
+          data-mp="-0.243,-0.291"
+          data-z="0.10"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 5px; height: 5px"></i>
+        </div>
+        <div
+          class="el far"
+          data-abs="1"
+          data-p="-0.582,0.283"
+          data-mp="-0.466,0.283"
+          data-z="1.03"
+          data-f="0,0"
+          aria-hidden="true"
+          style="visibility: hidden"
+        >
+          <i class="star" style="width: 6px; height: 6px"></i>
+        </div>
+      </section>
+
+      <section
+        class="st"
+        id="work"
+        data-label="Work"
+        data-gap="2.2"
+        data-hold=".55"
+        data-a="0.4,0.26"
+        data-ma="0.4,0.3"
+      >
+        <div
+          class="el far"
+          data-p="-0.12,-0.13"
+          data-mp="-0.05,-0.064"
+          data-z=".3"
+          data-f="-.15,0"
+          style="visibility: hidden"
+        >
+          <p
+            class="d bb wk-h split"
+            aria-label="Selected"
+            style="font-size: 45.9px"
+          >
+            <span class="w"
+              ><span class="c" style="--i: 0">S</span
+              ><span class="c" style="--i: 1">e</span
+              ><span class="c" style="--i: 2">l</span
+              ><span class="c" style="--i: 3">e</span
+              ><span class="c" style="--i: 4">c</span
+              ><span class="c" style="--i: 5">t</span
+              ><span class="c" style="--i: 6">e</span
+              ><span class="c" style="--i: 7">d</span></span
+            >
+          </p>
+        </div>
+        <div
+          class="el"
+          data-p="0.14,0.11"
+          data-mp="0.04,0.064"
+          data-z="0"
+          data-f=".15,0"
+          style="visibility: hidden"
+        >
+          <p
+            class="d bb wk-h split"
+            aria-label="Work"
+            style="font-size: 76.1px"
+          >
+            <span class="w"
+              ><span class="c" style="--i: 0">W</span
+              ><span class="c" style="--i: 1">o</span
+              ><span class="c" style="--i: 2">r</span
+              ><span class="c" style="--i: 3">k</span></span
+            >
+          </p>
+        </div>
+        <div
+          class="el"
+          data-p="-0.3,0.4"
+          data-mp="0,0.3"
+          data-z="-.15"
+          data-f="0,0"
+          style="visibility: hidden"
+        >
+          <span class="mono">Three selected projects</span>
+        </div>
+      </section>
+      <div id="work-stops"></div>
+      <section
+        class="st"
+        id="assist-ding-stop"
+        data-label="Assist-Ding"
+        data-gap="2.6"
+        data-hold="2.2"
+        data-ease="1"
+        data-a="0,0"
+        data-ma="0,0"
+        data-dk="1"
+      ></section>
+
+      <section
+        class="st"
+        id="contact"
+        data-label="Contact"
+        data-gap="3.4"
+        data-hold="1.2"
+        data-a="0.44,-0.07"
+        data-ma="0.47,-0.07"
+        data-end="1"
+      >
+        <div
+          class="el"
+          data-p="0,0.02"
+          data-mp="0,0.05"
+          data-z="0"
+          data-f="0,.1"
+          style="visibility: hidden"
+        >
+          <div class="ct-stack">
+            <div class="ct-wrap">
+            <h2
+              class="d bb ct-one split"
+              aria-label="Let's build something"
+              style="font-size: 19px"
+            >
+              Let's build something
+            </h2>
+            <span class="para" aria-hidden="true"
+              ><svg viewBox="0 0 60 100">
+                <g class="canopy">
+                  <path
+                    d="M2 22C2 6 15 0 30 0s28 6 28 22Q51 17 44 22 37 17 30 22 23 17 16 22 9 17 2 22Z"
+                    fill="var(--line)"
+                  ></path>
+                  <path
+                    d="M30 0Q20 9 16 22M30 0Q40 9 44 22"
+                    stroke="var(--bg)"
+                    stroke-width="1.2"
+                    fill="none"
+                    opacity=".5"
+                  ></path>
+                  <path
+                    d="M3 22 29 61M30 22 29.5 61M30 22 30.5 61M57 22 31 61"
+                    stroke="currentColor"
+                    stroke-width="1"
+                    fill="none"
+                  ></path>
+                </g>
+                <g transform="translate(12 44)">
+                  <circle cx="18" cy="9" r="4.6" fill="currentColor"></circle>
+                  <path
+                    d="M18 15 18 28M18 17 12 24 15 30M18 17 24 24 21 30M18 28 11 33 6 37M18 28 25 33 30 37"
+                    stroke="currentColor"
+                    stroke-width="4.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  ></path>
+                </g></svg
+            ></span>
+            </div>
+            <div class="ct-row">
+            <span class="ct-mail" id="mail">sdas169797@gmail.com</span
+            ><button class="pill" id="copy">Copy email</button>
+          </div>
+          <form
+            class="ct-form"
+            id="contact-form"
+            action="https://formspree.io/f/xoedrlgz"
+            method="POST"
+          >
+            <label class="ct-f"
+              ><span>Name</span
+              ><input
+                type="text"
+                name="name"
+                required
+                autocomplete="name"
+                placeholder="Your name"
+            /></label>
+            <label class="ct-f"
+              ><span>Email</span
+              ><input
+                type="email"
+                name="email"
+                required
+                autocomplete="email"
+                placeholder="you@example.com"
+            /></label>
+            <label class="ct-f"
+              ><span>Message</span
+              ><textarea
+                name="message"
+                rows="2"
+                required
+                placeholder="What do you need help with?"
+              ></textarea>
+            </label>
+            <div class="ct-f-row">
+              <button class="pill" type="submit">Send message</button>
+              <span
+                class="ct-f-status mono"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+              ></span>
+            </div>
+            </form>
+            <div class="ct-foot mono">
+            <a
+              href="https://www.linkedin.com/in/subhu89000/"
+              target="_blank"
+              rel="noopener"
+                >LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section
+      id="assist-ding"
+      aria-label="Assist-Ding project"
+      style="visibility: hidden; pointer-events: none"
+    >
+      <div class="panel">
+        <div class="dk-in">
+          <div class="dk-copy">
+            <h2 class="dk-h fly" style="--d: 0">Assist-Ding</h2>
+            <div class="dk-side">
+              <p class="fly" style="--d: 2">
+                A customer-assistance experience for routine questions,
+                order enquiries, and unattended hours.
+              </p>
+              <div class="dk-acts fly" style="--d: 4">
+                <a
+                  class="dk-cta"
+                  href="https://assist-ding.surge.sh/"
+                  target="_blank"
+                  rel="noopener"
+                  >Visit live site</a
+                >
+              </div>
+            </div>
+          </div>
+          <figure
+            class="dk-shot assist-diagram fly"
+            id="assist-diagram"
+            style="--d: 3"
+          >
+            <img
+              src="img/projects/assist-ding-flow.webp?v=13"
+              alt="Abstract shapes flow into interface panels and cards."
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div id="spacer" aria-hidden="true" style="height: 31306.2px"></div>
+
+    <div id="proj" role="dialog" aria-modal="true" aria-label="Project"></div>
+    <button class="pv-x" id="pvx" aria-label="Close project">&#10005;</button>
+    <div id="wipe" aria-hidden="true">
+      <svg viewBox="0 0 1000 600" preserveAspectRatio="none">
+        <path
+          id="wpath"
+          d="M-20 470 C 220 470 260 140 500 160 S 780 520 1020 300"
+        ></path>
+      </svg>
+      <div class="w-in">
+        <span class="mono" id="wnum">Next project</span>
+        <p class="d" id="wtitle"></p>
+      </div>
+    </div>
+
+    <div id="hud" class="mono" aria-hidden="true" style="--p: 0">
+      <div class="trk"><i></i></div>
+      <div id="ticks">
+        <i class="tk on" data-s="0" style="top: 0%"></i
+        ><i class="tk" data-s="2020.4555000000003" style="top: 6.68%"></i
+        ><i class="tk" data-s="4163.523" style="top: 13.76%"></i
+        ><i class="tk" data-s="6219.388" style="top: 20.56%"></i
+        ><i class="tk" data-s="13354.6665" style="top: 44.15%"></i
+        ><i class="tk" data-s="15643.0715" style="top: 51.71%"></i
+        ><i class="tk" data-s="17172.022" style="top: 56.77%"></i
+        ><i class="tk" data-s="24406.129999999997" style="top: 80.68%"></i
+        ><i class="tk" data-s="29551.606" style="top: 97.69%"></i>
+      </div>
+      <i class="hd"></i>
+      <div class="lb"><span id="hudn">01</span><b id="hudl">Home</b></div>
+    </div>
+
+    <div
+      style="
+        position: fixed;
+        left: 0px;
+        top: 0px;
+        width: 1px;
+        height: 100lvh;
+        visibility: hidden;
+        pointer-events: none;
+      "
+    ></div>
+    <script src="js/garden/garden-standalone.js?v=21"></script>
+    <script src="js/curved-line-patch.js?v=7"></script>
+    <script src="js/contact-form.js?v=1" defer></script>
+    <script>
+      (function () {
+        "use strict";
+        document.body.style.overflowX = "visible";
+        var canvas = document.getElementById("garden-canvas");
+        var title = document.querySelector("#hero .h-name");
+        if (!canvas || !window.Garden) {
+          if (title) title.style.opacity = "1";
+          return;
+        }
+        var prefersReducedMotion =
+          window.matchMedia &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (title) {
+          title.style.opacity = "0";
+          title.style.pointerEvents = "none";
+        }
+        if (!window.__garden) {
+          window.__garden = new Garden(canvas, {
+            text: "SUBHU",
+            boil: true,
+            maxDpr: 2,
+            density: 1,
+            introRise: !prefersReducedMotion,
+          });
+        }
+        // Keep body overflow visible (JS may reset it)
+        var obs = new MutationObserver(function () {
+          if (document.body.style.overflowX !== "visible") {
+            document.body.style.overflowX = "visible";
+          }
+        });
+        obs.observe(document.body, {
+          attributes: true,
+          attributeFilter: ["style"],
+        });
+      })();
+    </script>
+    <script>
+      // Pose frames 2-8 are deferred: only the first frame is needed for the
+      // first paint (it is the LCP element). Load the rest once the page is idle.
+      (function () {
+        var loadRest = function () {
+          var frames = document.querySelectorAll("img[data-defer-src]");
+          for (var i = 0; i < frames.length; i++) {
+            var f = frames[i];
+            if (!f.getAttribute("src")) {
+              f.setAttribute("src", f.getAttribute("data-defer-src"));
+              f.removeAttribute("data-defer-src");
+            }
+          }
+        };
+        if (window.requestIdleCallback) {
+          requestIdleCallback(loadRest, { timeout: 2500 });
+        } else {
+          setTimeout(loadRest, 1200);
+        }
+      })();
+    </script>
+    <!-- Cloudflare Web Analytics -->
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7260b3267e654d33b26380eb5a050008"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
